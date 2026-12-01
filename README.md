@@ -34,6 +34,6 @@ Classes meet once a week for one hour, Monday to Saturday, during 5:00–9:30 PM
 
 ## Publication status
 
-This version is for **private review**. The intended domain is `shalommusicschool.in`, with registration and connection still pending. Public deployment has not been authorized, and this source export does not include an automated deployment workflow.
+This version is for **private review**. The domain `shalommusicschool.in` has been purchased through Namecheap with PremiumDNS. Hosting and domain connection are still pending. Public deployment has not been authorized, and this source export does not include an automated deployment workflow.
 
-Hosting-specific metadata, credentials and local Git history are excluded. Once publication is approved and the domain is owned, the contents of `dist/` can be deployed to a static website host.
+Hosting-specific metadata, credentials and local Git history are excluded. Once publication is approved, the contents of `dist/` can be deployed to a static website host.
