@@ -20,6 +20,7 @@ Open [localhost:8000](http://localhost:8000). Serve the `dist/` directory as the
 - `dist/styles.css` — responsive layout and visual styling
 - `dist/app.js` — mobile navigation and footer year
 - `dist/assets/` — original SVG artwork and favicon
+- `.github/workflows/pages.yml` — uploads `dist/` and deploys it to GitHub Pages without a build step
 
 ## School contact
 
@@ -34,6 +35,14 @@ Classes meet once a week for one hour, Monday to Saturday, during 5:00–9:30 PM
 
 ## Publication status
 
-This version is for **private review**. The domain `shalommusicschool.in` has been purchased through Namecheap with PremiumDNS. Hosting and domain connection are still pending. Public deployment has not been authorized, and this source export does not include an automated deployment workflow.
+**Public publication has been authorized.** The domain `shalommusicschool.in` has been purchased through Namecheap with PremiumDNS. The target website address is `https://www.shalommusicschool.in/`. Deployment and domain connection still require verification; this source export does not establish that the website is live.
 
-Hosting-specific metadata, credentials and local Git history are excluded. Once publication is approved, the contents of `dist/` can be deployed to a static website host.
+## GitHub Pages deployment
+
+In repository **Settings → Pages**, select **GitHub Actions** as the publishing source. The workflow runs when site files or the workflow change on `main`, and it can also be started manually from the Actions tab. It uploads only `dist/`, then deploys that artifact to the `github-pages` environment.
+
+Set the custom domain to `www.shalommusicschool.in` in **Settings → Pages** before updating the domain's DNS records. A `CNAME` file is not included because GitHub ignores that file for custom Actions deployments; the domain must be configured through repository settings. Enable **Enforce HTTPS** when GitHub has issued the certificate.
+
+Check the successful workflow run and load the custom HTTPS address before treating deployment as complete. See GitHub's [custom workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) and [custom domain instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
+
+Credentials, unrelated hosting metadata and local Git history are excluded from this source export.
