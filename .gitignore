@@ -1,0 +1,27 @@
+# Local operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Dependencies and local runtime state
+node_modules/
+.sites-local/
+.sites-runtime/
+
+# Hosting metadata and credentials
+.openai/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary output and archives
+work/
+outputs/
+*.log
+*.zip
+*.tar
+*.tar.gz
